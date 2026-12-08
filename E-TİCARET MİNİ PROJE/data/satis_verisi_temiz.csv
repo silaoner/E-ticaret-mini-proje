@@ -1,0 +1,247 @@
+SiparisID,Tarih,Urun,Kategori,Fiyat,Adet,Maliyet,Sehir
+SIP-1001,2026-05-15,Parfüm 100ml,Kozmetik,1633.55,4,649.72,İstanbul
+SIP-1002,2026-07-14,Nevresim Takımı,Ev & Yaşam,885.49,4,413.08,İstanbul
+SIP-1003,2026-05-08,Cilt Bakım Kremi,Kozmetik,591.76,3,226.66,İstanbul
+SIP-1004,2026-02-02,Spor Ayakkabı,Giyim,1507.19,4,760.37,İstanbul
+SIP-1005,2026-06-25,Parfüm 100ml,Kozmetik,1694.09,7,668.68,İstanbul
+SIP-1006,2026-01-22,Kahve Makinesi,Ev & Yaşam,3294.35,6,1979.63,İstanbul
+SIP-1007,2026-08-26,Parfüm 100ml,Kozmetik,1694.4,6,682.54,Adana
+SIP-1008,2026-06-07,Cilt Bakım Kremi,Kozmetik,552.97,1,229.24,Ankara
+SIP-1009,2026-02-07,Spor Ayakkabı,Giyim,1419.46,6,787.71,Ankara
+SIP-1010,2026-08-18,Nevresim Takımı,Ev & Yaşam,851.33,6,413.57,İzmir
+SIP-1011,2026-02-20,Cilt Bakım Kremi,Kozmetik,586.27,3,225.23,İstanbul
+SIP-1012,2026-09-21,Cilt Bakım Kremi,Kozmetik,532.98,6,218.95,Adana
+SIP-1013,2026-10-10,Kahve Makinesi,Ev & Yaşam,3151.87,1,1944.92,Bursa
+SIP-1014,2026-01-27,Kot Pantolon,Giyim,686.22,2,348.34,İstanbul
+SIP-1015,2026-08-14,Spor Ayakkabı,Giyim,1487.08,7,771.27,Ankara
+SIP-1016,2026-10-04,Akıllı Saat,Elektronik,2655.52,3,1548.22,Antalya
+SIP-1017,2026-10-13,Cilt Bakım Kremi,Kozmetik,585.45,2,219.96,Adana
+SIP-1018,2026-04-07,Kot Pantolon,Giyim,686.54,3,347.16,Ankara
+SIP-1019,2026-10-11,Akıllı Saat,Elektronik,2670.0,5,1666.38,İzmir
+SIP-1020,2026-10-31,Spor Ayakkabı,Giyim,1489.07,4,788.99,İstanbul
+SIP-1021,2026-05-27,Kablosuz Kulaklık,Elektronik,1194.63,5,756.04,Adana
+SIP-1022,2026-01-04,Kot Pantolon,Giyim,729.44,6,354.63,İstanbul
+SIP-1023,2026-02-04,Roman Seti,Kitap,405.05,2,180.75,Adana
+SIP-1024,2026-07-11,Kablosuz Kulaklık,Elektronik,1198.97,6,762.27,İzmir
+SIP-1025,2026-02-18,Kahve Makinesi,Ev & Yaşam,3229.15,4,1935.61,İzmir
+SIP-1026,2026-01-17,Parfüm 100ml,Kozmetik,1571.73,3,711.35,Ankara
+SIP-1027,2026-06-21,Nevresim Takımı,Ev & Yaşam,843.99,4,405.24,İstanbul
+SIP-1028,2026-08-08,Roman Seti,Kitap,402.59,1,188.38,İstanbul
+SIP-1029,2026-06-07,Kahve Makinesi,Ev & Yaşam,3047.23,4,1917.07,İstanbul
+SIP-1030,2026-02-15,Spor Ayakkabı,Giyim,1453.88,1,839.75,İstanbul
+SIP-1031,2026-01-06,Kahve Makinesi,Ev & Yaşam,3175.3,4,2000.44,Bursa
+SIP-1032,2026-04-09,Parfüm 100ml,Kozmetik,1674.12,7,686.49,İstanbul
+SIP-1033,2026-08-21,Spor Ayakkabı,Giyim,1522.12,1,765.37,İstanbul
+SIP-1034,2026-02-06,Roman Seti,Kitap,422.79,2,194.75,Adana
+SIP-1035,2026-10-07,Parfüm 100ml,Kozmetik,1674.8,6,660.27,Antalya
+SIP-1036,2026-10-29,Akıllı Saat,Elektronik,2596.34,6,1663.69,Antalya
+SIP-1037,2026-06-30,Nevresim Takımı,Ev & Yaşam,833.74,5,407.62,Adana
+SIP-1038,2026-04-05,Roman Seti,Kitap,400.81,6,184.12,İstanbul
+SIP-1039,2026-04-09,Akıllı Saat,Elektronik,2530.26,3,1525.85,Ankara
+SIP-1040,2026-07-07,Roman Seti,Kitap,384.31,7,189.47,Bursa
+SIP-1041,2026-04-26,Spor Ayakkabı,Giyim,1477.1,4,805.19,İzmir
+SIP-1042,2026-07-10,Akıllı Saat,Elektronik,2516.81,5,1530.51,İstanbul
+SIP-1043,2026-09-10,Nevresim Takımı,Ev & Yaşam,896.13,3,431.57,Bursa
+SIP-1044,2026-06-10,Parfüm 100ml,Kozmetik,1723.4,3,676.82,İstanbul
+SIP-1045,2026-09-13,Cilt Bakım Kremi,Kozmetik,562.25,1,220.54,İstanbul
+SIP-1046,2026-05-08,Kahve Makinesi,Ev & Yaşam,3075.04,6,1988.15,Ankara
+SIP-1047,2026-01-18,Kablosuz Kulaklık,Elektronik,1146.77,2,742.56,İzmir
+SIP-1048,2026-10-08,Nevresim Takımı,Ev & Yaşam,909.67,2,422.5,İzmir
+SIP-1049,2026-08-11,Akıllı Saat,Elektronik,2673.71,5,1544.84,İstanbul
+SIP-1050,2026-02-23,Cilt Bakım Kremi,Kozmetik,540.59,7,213.0,Antalya
+SIP-1051,2026-02-27,Nevresim Takımı,Ev & Yaşam,884.34,2,435.19,İstanbul
+SIP-1052,2026-06-23,Akıllı Saat,Elektronik,2399.52,4,1671.38,İstanbul
+SIP-1053,2026-10-07,Kot Pantolon,Giyim,680.13,2,345.57,Antalya
+SIP-1054,2026-04-24,Kot Pantolon,Giyim,684.73,5,341.98,Adana
+SIP-1055,2026-10-15,Nevresim Takımı,Ev & Yaşam,840.04,2,426.05,Antalya
+SIP-1056,2026-05-31,Kot Pantolon,Giyim,755.62,4,346.81,Bursa
+SIP-1057,2026-05-07,Akıllı Saat,Elektronik,2601.5,1,1524.06,İzmir
+SIP-1058,2026-06-04,Akıllı Saat,Elektronik,2547.66,7,1544.98,Ankara
+SIP-1059,2026-09-30,Nevresim Takımı,Ev & Yaşam,888.95,5,429.07,İstanbul
+SIP-1060,2026-04-14,Cilt Bakım Kremi,Kozmetik,587.94,1,223.5,Ankara
+SIP-1061,2026-10-26,Parfüm 100ml,Kozmetik,1719.41,1,647.84,İstanbul
+SIP-1062,2026-09-03,Roman Seti,Kitap,383.01,1,184.72,İstanbul
+SIP-1064,2026-02-08,Spor Ayakkabı,Giyim,1397.62,7,813.75,Ankara
+SIP-1065,2026-06-19,Akıllı Saat,Elektronik,2484.09,6,1523.15,İstanbul
+SIP-1066,2026-09-04,Spor Ayakkabı,Giyim,1409.48,7,768.33,İstanbul
+SIP-1067,2026-01-26,Cilt Bakım Kremi,Kozmetik,568.75,3,226.6,İzmir
+SIP-1068,2026-01-13,Roman Seti,Kitap,400.19,6,183.89,İstanbul
+SIP-1069,2026-02-05,Roman Seti,Kitap,391.93,7,192.9,Antalya
+SIP-1070,2026-06-22,Kablosuz Kulaklık,Elektronik,1181.49,1,730.36,Ankara
+SIP-1071,2026-01-20,Roman Seti,Kitap,398.74,5,182.39,Ankara
+SIP-1072,2026-09-21,Parfüm 100ml,Kozmetik,1574.07,6,662.54,İzmir
+SIP-1073,2026-05-22,Roman Seti,Kitap,403.57,4,194.22,Bursa
+SIP-1074,2026-05-23,Cilt Bakım Kremi,Kozmetik,562.38,4,227.83,İstanbul
+SIP-1075,2026-04-02,Kablosuz Kulaklık,Elektronik,1183.64,2,774.77,İzmir
+SIP-1076,2026-10-15,Cilt Bakım Kremi,Kozmetik,551.9,6,217.74,Ankara
+SIP-1077,2026-08-03,Cilt Bakım Kremi,Kozmetik,565.6,5,223.7,İstanbul
+SIP-1078,2026-02-20,Kahve Makinesi,Ev & Yaşam,3054.2,3,1941.0,Antalya
+SIP-1079,2026-06-02,Kablosuz Kulaklık,Elektronik,1160.78,1,734.49,Bursa
+SIP-1080,2026-07-05,Cilt Bakım Kremi,Kozmetik,527.95,2,228.72,İzmir
+SIP-1081,2026-03-04,Kahve Makinesi,Ev & Yaşam,3324.03,4,1902.6,Antalya
+SIP-1082,2026-07-09,Kahve Makinesi,Ev & Yaşam,3112.91,3,1917.1,Antalya
+SIP-1083,2026-05-05,Kablosuz Kulaklık,Elektronik,1230.66,3,728.09,İzmir
+SIP-1084,2026-05-30,Spor Ayakkabı,Giyim,1550.76,1,762.12,Bursa
+SIP-1085,2026-02-27,Parfüm 100ml,Kozmetik,1537.21,6,658.34,İzmir
+SIP-1086,2026-06-29,Roman Seti,Kitap,425.59,4,191.58,İzmir
+SIP-1087,2026-06-19,Parfüm 100ml,Kozmetik,1634.73,5,674.66,İzmir
+SIP-1088,2026-09-28,Roman Seti,Kitap,388.57,3,197.46,Bursa
+SIP-1089,2026-02-23,Cilt Bakım Kremi,Kozmetik,551.9,1,226.98,İstanbul
+SIP-1090,2026-04-11,Akıllı Saat,Elektronik,2547.66,5,1574.69,Antalya
+SIP-1091,2026-09-21,Kablosuz Kulaklık,Elektronik,1214.94,6,731.96,Antalya
+SIP-1092,2026-02-22,Parfüm 100ml,Kozmetik,1724.94,4,671.82,İstanbul
+SIP-1093,2026-03-01,Parfüm 100ml,Kozmetik,1598.36,6,686.14,Bursa
+SIP-1094,2026-04-18,Cilt Bakım Kremi,Kozmetik,576.09,3,214.9,İstanbul
+SIP-1095,2026-01-05,Spor Ayakkabı,Giyim,1451.58,5,809.93,İstanbul
+SIP-1096,2026-04-13,Kahve Makinesi,Ev & Yaşam,3279.15,5,1981.88,Bursa
+SIP-1097,2026-07-15,Cilt Bakım Kremi,Kozmetik,563.19,5,221.15,İstanbul
+SIP-1098,2026-09-19,Kot Pantolon,Giyim,670.78,3,347.76,Bursa
+SIP-1099,2026-02-16,Kahve Makinesi,Ev & Yaşam,2959.84,3,1958.89,Bursa
+SIP-1100,2026-05-24,Kablosuz Kulaklık,Elektronik,1160.88,6,783.63,Ankara
+SIP-1101,2026-09-26,Kahve Makinesi,Ev & Yaşam,2950.51,2,2052.72,İstanbul
+SIP-1102,2026-05-04,Spor Ayakkabı,Giyim,1391.71,6,771.21,İstanbul
+SIP-1104,2026-06-07,Kablosuz Kulaklık,Elektronik,1223.36,1,749.06,Adana
+SIP-1105,2026-05-27,Spor Ayakkabı,Giyim,1518.86,5,831.56,İzmir
+SIP-1106,2026-05-25,Parfüm 100ml,Kozmetik,1709.94,2,700.39,İstanbul
+SIP-1107,2026-04-30,Parfüm 100ml,Kozmetik,1641.71,1,674.91,İzmir
+SIP-1108,2026-10-02,Roman Seti,Kitap,417.76,2,180.93,Ankara
+SIP-1109,2026-04-02,Kahve Makinesi,Ev & Yaşam,3250.1,7,1953.74,Bursa
+SIP-1110,2026-02-27,Parfüm 100ml,Kozmetik,1598.59,6,682.83,İstanbul
+SIP-1111,2026-08-17,Kablosuz Kulaklık,Elektronik,1177.61,3,760.01,Bursa
+SIP-1112,2026-04-27,Nevresim Takımı,Ev & Yaşam,830.16,5,409.83,Ankara
+SIP-1113,2026-10-06,Nevresim Takımı,Ev & Yaşam,835.28,6,404.85,Adana
+SIP-1114,2026-05-07,Spor Ayakkabı,Giyim,1429.29,1,826.79,İstanbul
+SIP-1115,2026-05-09,Parfüm 100ml,Kozmetik,1563.1,7,712.94,İzmir
+SIP-1116,2026-02-27,Parfüm 100ml,Kozmetik,1702.67,7,681.75,Adana
+SIP-1117,2026-05-02,Nevresim Takımı,Ev & Yaşam,891.15,7,406.21,İstanbul
+SIP-1118,2026-01-01,Parfüm 100ml,Kozmetik,1529.75,1,664.52,Adana
+SIP-1119,2026-08-27,Kahve Makinesi,Ev & Yaşam,3053.28,1,1903.68,İzmir
+SIP-1120,2026-10-17,Kot Pantolon,Giyim,667.02,1,364.5,İstanbul
+SIP-1121,2026-04-06,Akıllı Saat,Elektronik,2536.9,1,1538.84,İstanbul
+SIP-1122,2026-05-06,Roman Seti,Kitap,404.76,7,191.45,İzmir
+SIP-1123,2026-04-28,Spor Ayakkabı,Giyim,1534.21,7,781.92,İstanbul
+SIP-1124,2026-02-17,Kot Pantolon,Giyim,693.01,2,351.9,İzmir
+SIP-1125,2026-03-30,Nevresim Takımı,Ev & Yaşam,897.71,6,426.36,İstanbul
+SIP-1126,2026-08-25,Parfüm 100ml,Kozmetik,1721.34,5,702.42,İzmir
+SIP-1127,2026-09-29,Roman Seti,Kitap,384.6,3,184.42,İstanbul
+SIP-1128,2026-07-08,Parfüm 100ml,Kozmetik,1684.7,7,646.75,Antalya
+SIP-1129,2026-07-11,Kablosuz Kulaklık,Elektronik,1232.03,3,722.77,Adana
+SIP-1130,2026-03-10,Kablosuz Kulaklık,Elektronik,1214.89,6,780.0,Adana
+SIP-1131,2026-10-05,Roman Seti,Kitap,401.87,6,197.1,Bursa
+SIP-1132,2026-09-04,Roman Seti,Kitap,420.8,3,191.85,İstanbul
+SIP-1133,2026-03-17,Nevresim Takımı,Ev & Yaşam,878.15,7,424.22,Bursa
+SIP-1134,2026-06-03,Roman Seti,Kitap,421.86,3,193.14,İstanbul
+SIP-1135,2026-05-24,Kahve Makinesi,Ev & Yaşam,3308.97,2,1935.07,İstanbul
+SIP-1136,2026-03-27,Parfüm 100ml,Kozmetik,1648.39,4,708.18,İstanbul
+SIP-1137,2026-07-04,Kot Pantolon,Giyim,754.22,7,347.16,Ankara
+SIP-1138,2026-10-12,Cilt Bakım Kremi,Kozmetik,565.98,7,217.43,Bursa
+SIP-1139,2026-08-08,Roman Seti,Kitap,413.11,5,190.36,İzmir
+SIP-1140,2026-03-10,Spor Ayakkabı,Giyim,1482.08,1,763.76,Ankara
+SIP-1141,2026-02-16,Kablosuz Kulaklık,Elektronik,1154.2,4,724.97,İstanbul
+SIP-1142,2026-04-04,Kahve Makinesi,Ev & Yaşam,3237.74,6,2047.61,Adana
+SIP-1143,2026-08-26,Cilt Bakım Kremi,Kozmetik,561.64,7,210.82,Ankara
+SIP-1144,2026-07-23,Kot Pantolon,Giyim,706.03,3,353.61,Ankara
+SIP-1146,2026-02-08,Roman Seti,Kitap,395.49,5,187.9,Bursa
+SIP-1147,2026-04-10,Nevresim Takımı,Ev & Yaşam,865.36,6,411.13,İzmir
+SIP-1148,2026-10-16,Kablosuz Kulaklık,Elektronik,1248.83,1,739.18,İstanbul
+SIP-1149,2026-09-11,Kablosuz Kulaklık,Elektronik,1264.25,1,766.43,İstanbul
+SIP-1150,2026-08-10,Nevresim Takımı,Ev & Yaşam,858.26,5,411.48,İzmir
+SIP-1151,2026-01-23,Parfüm 100ml,Kozmetik,1695.16,5,684.52,İzmir
+SIP-1152,2026-09-07,Akıllı Saat,Elektronik,2624.9,3,1596.17,İstanbul
+SIP-1153,2026-01-10,Kahve Makinesi,Ev & Yaşam,2971.69,7,2032.73,Adana
+SIP-1154,2026-09-03,Kablosuz Kulaklık,Elektronik,1147.15,1,782.76,İstanbul
+SIP-1155,2026-04-10,Spor Ayakkabı,Giyim,1494.52,6,818.61,Ankara
+SIP-1156,2026-10-17,Kablosuz Kulaklık,Elektronik,1194.2,4,728.62,Adana
+SIP-1157,2026-06-29,Cilt Bakım Kremi,Kozmetik,537.45,6,209.69,Ankara
+SIP-1158,2026-08-11,Kablosuz Kulaklık,Elektronik,1230.43,2,732.17,İzmir
+SIP-1159,2026-09-07,Kablosuz Kulaklık,Elektronik,1193.28,2,757.13,Ankara
+SIP-1160,2026-05-27,Akıllı Saat,Elektronik,2549.61,5,1528.23,İstanbul
+SIP-1161,2026-04-06,Akıllı Saat,Elektronik,2524.54,3,1599.42,Adana
+SIP-1162,2026-09-14,Kot Pantolon,Giyim,718.21,2,353.39,Ankara
+SIP-1163,2026-01-04,Parfüm 100ml,Kozmetik,1603.26,1,668.73,Antalya
+SIP-1164,2026-01-16,Spor Ayakkabı,Giyim,1509.01,6,821.67,İstanbul
+SIP-1165,2026-10-07,Kablosuz Kulaklık,Elektronik,1168.09,6,720.49,İstanbul
+SIP-1166,2026-09-04,Kablosuz Kulaklık,Elektronik,1248.65,5,718.14,İstanbul
+SIP-1167,2026-09-15,Kahve Makinesi,Ev & Yaşam,3110.9,7,2045.64,İzmir
+SIP-1168,2026-06-09,Akıllı Saat,Elektronik,2659.15,7,1599.28,İstanbul
+SIP-1169,2026-06-01,Spor Ayakkabı,Giyim,1474.62,4,815.07,Antalya
+SIP-1170,2026-06-27,Kot Pantolon,Giyim,753.55,5,347.72,Ankara
+SIP-1171,2026-06-12,Parfüm 100ml,Kozmetik,1645.2,4,662.76,Adana
+SIP-1172,2026-02-02,Nevresim Takımı,Ev & Yaşam,832.24,7,433.4,İstanbul
+SIP-1173,2026-06-28,Parfüm 100ml,Kozmetik,1690.93,5,700.36,Antalya
+SIP-1174,2026-04-11,Cilt Bakım Kremi,Kozmetik,547.17,5,224.28,Bursa
+SIP-1175,2026-09-25,Kablosuz Kulaklık,Elektronik,1194.23,5,732.91,Bursa
+SIP-1176,2026-03-06,Kot Pantolon,Giyim,667.89,7,353.16,Antalya
+SIP-1177,2026-06-17,Cilt Bakım Kremi,Kozmetik,561.73,4,216.94,Bursa
+SIP-1178,2026-02-12,Spor Ayakkabı,Giyim,1478.24,4,767.33,İzmir
+SIP-1179,2026-02-13,Nevresim Takımı,Ev & Yaşam,846.84,5,437.53,İstanbul
+SIP-1180,2026-10-12,Akıllı Saat,Elektronik,2665.62,2,1541.89,İstanbul
+SIP-1181,2026-01-12,Kot Pantolon,Giyim,676.72,3,365.76,Antalya
+SIP-1182,2026-04-05,Kot Pantolon,Giyim,695.04,7,348.11,İzmir
+SIP-1183,2026-10-29,Kablosuz Kulaklık,Elektronik,1190.17,3,726.38,Bursa
+SIP-1184,2026-09-10,Roman Seti,Kitap,384.8,3,190.8,Ankara
+SIP-1185,2026-08-30,Kot Pantolon,Giyim,708.78,4,363.05,İstanbul
+SIP-1186,2026-02-04,Kahve Makinesi,Ev & Yaşam,3222.18,4,2046.44,İstanbul
+SIP-1187,2026-08-03,Nevresim Takımı,Ev & Yaşam,864.04,2,432.88,İzmir
+SIP-1188,2026-03-31,Nevresim Takımı,Ev & Yaşam,824.85,3,426.67,Ankara
+SIP-1189,2026-09-21,Kahve Makinesi,Ev & Yaşam,3097.05,3,2038.46,İstanbul
+SIP-1191,2026-03-31,Kahve Makinesi,Ev & Yaşam,3294.93,4,1949.93,İstanbul
+SIP-1192,2026-04-25,Nevresim Takımı,Ev & Yaşam,816.84,3,419.56,İzmir
+SIP-1193,2026-04-15,Parfüm 100ml,Kozmetik,1644.23,6,661.04,İstanbul
+SIP-1194,2026-07-15,Nevresim Takımı,Ev & Yaşam,916.48,2,440.48,Bursa
+SIP-1195,2026-04-24,Roman Seti,Kitap,407.9,6,198.44,İstanbul
+SIP-1196,2026-03-16,Kablosuz Kulaklık,Elektronik,1284.15,6,715.46,Ankara
+SIP-1197,2026-08-05,Cilt Bakım Kremi,Kozmetik,539.38,7,224.52,İstanbul
+SIP-1198,2026-10-04,Parfüm 100ml,Kozmetik,1678.07,7,708.92,İstanbul
+SIP-1199,2026-09-06,Akıllı Saat,Elektronik,2547.66,2,1548.89,Ankara
+SIP-1200,2026-06-13,Cilt Bakım Kremi,Kozmetik,562.38,6,221.49,Ankara
+SIP-1201,2026-07-11,Kablosuz Kulaklık,Elektronik,1149.73,3,781.16,İzmir
+SIP-1202,2026-08-15,Roman Seti,Kitap,387.68,4,181.14,İstanbul
+SIP-1203,2026-06-26,Roman Seti,Kitap,386.92,2,193.75,İzmir
+SIP-1204,2026-04-09,Akıllı Saat,Elektronik,2598.33,5,1567.58,Antalya
+SIP-1205,2026-02-05,Parfüm 100ml,Kozmetik,1695.64,6,708.86,Bursa
+SIP-1206,2026-04-06,Kahve Makinesi,Ev & Yaşam,3247.1,2,2094.21,İstanbul
+SIP-1207,2026-06-01,Parfüm 100ml,Kozmetik,1526.34,1,710.21,Ankara
+SIP-1208,2026-05-31,Roman Seti,Kitap,425.1,1,189.51,İstanbul
+SIP-1209,2026-07-09,Nevresim Takımı,Ev & Yaşam,846.63,7,435.21,İstanbul
+SIP-1210,2026-08-12,Kablosuz Kulaklık,Elektronik,1201.96,4,775.84,Adana
+SIP-1211,2026-02-06,Akıllı Saat,Elektronik,2409.08,3,1571.06,İstanbul
+SIP-1212,2026-09-25,Kablosuz Kulaklık,Elektronik,1255.04,4,774.67,Ankara
+SIP-1213,2026-07-02,Spor Ayakkabı,Giyim,1411.86,4,762.96,İzmir
+SIP-1214,2026-01-13,Spor Ayakkabı,Giyim,1483.81,4,807.7,İzmir
+SIP-1215,2026-10-06,Parfüm 100ml,Kozmetik,1694.87,4,661.64,Ankara
+SIP-1216,2026-08-05,Roman Seti,Kitap,384.64,5,182.79,İstanbul
+SIP-1217,2026-10-13,Roman Seti,Kitap,407.84,5,181.96,İstanbul
+SIP-1218,2026-09-30,Kahve Makinesi,Ev & Yaşam,3038.99,7,2039.26,Ankara
+SIP-1219,2026-03-03,Kahve Makinesi,Ev & Yaşam,3083.2,2,1967.97,İstanbul
+SIP-1220,2026-03-25,Kahve Makinesi,Ev & Yaşam,3136.01,1,2044.95,İstanbul
+SIP-1221,2026-08-05,Nevresim Takımı,Ev & Yaşam,846.74,4,401.74,İstanbul
+SIP-1222,2026-07-06,Cilt Bakım Kremi,Kozmetik,568.89,7,215.94,İstanbul
+SIP-1223,2026-01-19,Kot Pantolon,Giyim,708.64,2,351.38,Ankara
+SIP-1224,2026-06-26,Cilt Bakım Kremi,Kozmetik,564.27,1,226.4,İstanbul
+SIP-1225,2026-04-10,Kablosuz Kulaklık,Elektronik,1254.94,6,736.41,Ankara
+SIP-1226,2026-08-21,Cilt Bakım Kremi,Kozmetik,562.38,3,222.77,İzmir
+SIP-1227,2026-03-17,Nevresim Takımı,Ev & Yaşam,846.84,5,436.21,Bursa
+SIP-1228,2026-09-22,Kablosuz Kulaklık,Elektronik,1228.06,6,758.69,İstanbul
+SIP-1229,2026-10-11,Cilt Bakım Kremi,Kozmetik,549.58,1,214.13,İstanbul
+SIP-1230,2026-07-25,Nevresim Takımı,Ev & Yaşam,844.79,6,400.02,İstanbul
+SIP-1231,2026-08-11,Kot Pantolon,Giyim,746.87,3,362.95,İzmir
+SIP-1232,2026-02-21,Cilt Bakım Kremi,Kozmetik,565.94,7,209.47,İzmir
+SIP-1233,2026-05-24,Nevresim Takımı,Ev & Yaşam,834.5,1,435.74,İstanbul
+SIP-1234,2026-03-10,Kahve Makinesi,Ev & Yaşam,3145.79,6,2005.79,Adana
+SIP-1235,2026-04-09,Roman Seti,Kitap,397.18,5,198.34,İstanbul
+SIP-1236,2026-01-25,Kahve Makinesi,Ev & Yaşam,3321.28,5,2059.76,Ankara
+SIP-1237,2026-02-22,Roman Seti,Kitap,380.39,2,199.46,İzmir
+SIP-1238,2026-05-31,Akıllı Saat,Elektronik,2448.23,6,1576.11,Antalya
+SIP-1239,2026-05-24,Akıllı Saat,Elektronik,2493.74,4,1642.75,İzmir
+SIP-1240,2026-02-26,Akıllı Saat,Elektronik,2533.54,6,1584.31,Bursa
+SIP-1241,2026-02-08,Kot Pantolon,Giyim,742.42,7,349.3,İstanbul
+SIP-1242,2026-04-19,Kahve Makinesi,Ev & Yaşam,2980.42,1,2025.5,Bursa
+SIP-1243,2026-06-30,Roman Seti,Kitap,421.9,1,197.1,İstanbul
+SIP-1244,2026-02-11,Nevresim Takımı,Ev & Yaşam,813.65,7,440.33,Antalya
+SIP-1245,2026-07-05,Kablosuz Kulaklık,Elektronik,1271.4,6,770.12,Ankara
+SIP-1246,2026-08-11,Nevresim Takımı,Ev & Yaşam,813.21,7,416.55,Bursa
+SIP-1247,2026-05-02,Kablosuz Kulaklık,Elektronik,1142.85,3,744.1,Ankara
+SIP-1248,2026-05-13,Spor Ayakkabı,Giyim,1508.88,7,819.01,İzmir
+SIP-1249,2026-06-12,Nevresim Takımı,Ev & Yaşam,917.7,5,409.03,Ankara
+SIP-1250,2026-08-03,Cilt Bakım Kremi,Kozmetik,586.61,7,211.43,İzmir
